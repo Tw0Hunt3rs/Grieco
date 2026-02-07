@@ -1,0 +1,7 @@
+cd /path/to/discord-voice-stayer
+git init
+git add .
+git commit -m "initial"
+git branch -M main
+git remote add origin https://github.com/TUO_USERNAME/NOME-REPO.git
+git push -u origin main
